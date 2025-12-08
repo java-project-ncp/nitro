@@ -6,6 +6,8 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.List;
+
 @Entity
 @Table(name = "testimonials")
 @Getter
@@ -20,7 +22,7 @@ public class TestimonialMember {
     private String text;
     private String description;
 
-    @OneToMany(mappedBy = "testimonialMember")
-    private TestimonialMember testimonialMember;
+    @OneToMany(mappedBy = "testimonialMember", cascade = CascadeType.ALL)
+    private List<TestimonialComment> testimonialComments;
 
 }

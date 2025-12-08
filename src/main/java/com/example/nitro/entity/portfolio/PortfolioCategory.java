@@ -6,6 +6,8 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.List;
+
 @Entity
 @Table(name = "portfolio_category")
 @Getter
@@ -19,7 +21,7 @@ public class PortfolioCategory {
 
     private String name;
 
-    @OneToMany(mappedBy = "portfolioCategory")
-    private PortfolioCategory portfolioCategory;
+    @OneToMany(mappedBy = "portfolioCategory", cascade = CascadeType.ALL)
+    private List<PortfolioCategoryImage> portfolioCategoryImages;
 
 }

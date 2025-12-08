@@ -28,7 +28,7 @@ public class TeamMember {
     @JoinColumn(name = "team_member_position_id")
     private TeamMemberPosition teamMemberPosition;
 
-    @OneToMany(mappedBy = "teamMember") // bir iscinin bir cox hesabi ola biler || mappendBy = birlesdiri
+    @OneToMany(mappedBy = "teamMember", cascade = CascadeType.ALL) // bir iscinin bir cox hesabi ola biler || mappendBy = birlesdiri
     private List<TeamSocialMedia> teamSocialMedia; // coxluu
 
 

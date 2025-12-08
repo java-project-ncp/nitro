@@ -18,6 +18,6 @@ public class TestimonialComment {
     private Long id;
 
     @ManyToOne
-    @JoinColumn(name = "testimonial_member")
+    @JoinColumn(name = "testimonial_member_id")
     private TestimonialMember testimonialMember;
 }

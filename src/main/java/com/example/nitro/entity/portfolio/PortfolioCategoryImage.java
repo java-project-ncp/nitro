@@ -21,7 +21,7 @@ public class PortfolioCategoryImage {
     private String imgUrl;
 
     @ManyToOne
-    @JoinColumn(name = "portfolio_category")
+    @JoinColumn(name = "portfolio_category_id")
     private PortfolioCategory portfolioCategory;
 
 }

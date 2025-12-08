@@ -21,7 +21,7 @@ public class TeamMemberPosition {
     // bir is(one) bir cox nefere(many)  aid ola biler
     // meselen dizayner = 1isci, 2isci.. ve s.
 
-    @OneToMany(mappedBy = "teamMemberPosition")  //one = olduqu class(esas class) | many ise diger class a baqlanir
+    @OneToMany(mappedBy = "teamMemberPosition", cascade = CascadeType.ALL)  //one = olduqu class(esas class) | many ise diger class a baqlanir
     private List<TeamMember> teamMember; //coxlu isler var deye
 
     // Qeyd: esas classa @JoinColum verilmir
